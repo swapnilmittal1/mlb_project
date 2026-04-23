@@ -1,0 +1,6 @@
+pair_name,case_group,suggested_failure_mode,case_count
+human_yeast,blast better,paralog_or_functional_ambiguity,24
+human_yeast,blast better,embedding_miss_or_analog_confusion,1
+human_yeast,cosine better,paralog_or_functional_ambiguity,6
+human_yeast,cosine better,sequence_identity_limit_or_remote_signal,1
+human_yeast,tie,paralog_or_functional_ambiguity,25

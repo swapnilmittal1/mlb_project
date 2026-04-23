@@ -1,0 +1,13 @@
+identity_bin,blast_vs_cosine,query_count
+<30%,blast better,100
+<30%,cosine better,7
+<30%,neither top-k,1
+<30%,tie,56
+30-50%,blast better,93
+30-50%,cosine better,1
+30-50%,neither top-k,0
+30-50%,tie,163
+>50%,blast better,20
+>50%,cosine better,1
+>50%,neither top-k,0
+>50%,tie,65

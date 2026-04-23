@@ -1,0 +1,4 @@
+pair_name,case_group,resolved_failure_mode,case_count
+human_yeast,blast better,,25
+human_yeast,cosine better,,7
+human_yeast,tie,,25

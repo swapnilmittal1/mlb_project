@@ -1,0 +1,22 @@
+{
+  "version": "1.2",
+  "dbname": "mouse_blast_db",
+  "dbtype": "Protein",
+  "db-version": 5,
+  "description": "/Users/swapnilmittal/Downloads/mlb_project/data/processed/human_mouse/benchmark_results/pilot_500_2000/blast_baseline/work/mouse_targets.fasta",
+  "number-of-letters": 856043,
+  "number-of-sequences": 2000,
+  "last-updated": "2026-04-22T23:31:00",
+  "number-of-volumes": 1,
+  "bytes-total": 1193824,
+  "bytes-to-cache": 874276,
+  "files": [
+    "mouse_blast_db.pdb",
+    "mouse_blast_db.phr",
+    "mouse_blast_db.pin",
+    "mouse_blast_db.pot",
+    "mouse_blast_db.psq",
+    "mouse_blast_db.ptf",
+    "mouse_blast_db.pto"
+  ]
+}

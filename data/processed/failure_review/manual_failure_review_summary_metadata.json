@@ -1,0 +1,5 @@
+{
+  "review_csv": "data/processed/failure_review/manual_failure_review_curated.csv",
+  "n_reviewed_rows": 57,
+  "created_at_utc": "2026-04-23T03:53:30.009487+00:00"
+}

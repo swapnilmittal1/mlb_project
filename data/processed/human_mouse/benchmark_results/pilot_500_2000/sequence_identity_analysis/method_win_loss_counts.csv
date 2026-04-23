@@ -1,0 +1,7 @@
+identity_bin,blast_vs_cosine,query_count
+<30%,blast better,0
+<30%,tie,0
+30-50%,blast better,5
+30-50%,tie,11
+>50%,blast better,10
+>50%,tie,474

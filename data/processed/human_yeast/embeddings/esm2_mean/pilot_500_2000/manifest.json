@@ -1,0 +1,35 @@
+{
+  "pair_name": "human_yeast",
+  "model_name": "facebook/esm2_t33_650M_UR50D",
+  "pooling": "mean",
+  "max_length": 1022,
+  "batch_size": 4,
+  "seed": 42,
+  "created_at_utc": "2026-04-22T19:03:44.292447+00:00",
+  "proteins_source": "data/processed/human_yeast/proteins.parquet",
+  "subset_json": "data/processed/human_yeast/subsets/pilot_500_2000.json",
+  "subset_stats": {
+    "source_candidates_with_go_and_ortholog": 1972,
+    "selected_source_proteins": 500,
+    "selected_target_positive_proteins": 406,
+    "selected_target_extra_proteins": 1594,
+    "selected_target_proteins_total": 2000,
+    "ortholog_pairs_in_subset": 652
+  },
+  "human": {
+    "n_input": 500,
+    "n_embedded": 500,
+    "n_failed": 0,
+    "embedding_dim": 1280,
+    "array_path": "data/processed/human_yeast/embeddings/esm2_mean/pilot_500_2000/human_esm2_mean.npy",
+    "rows_path": "data/processed/human_yeast/embeddings/esm2_mean/pilot_500_2000/human_rows.parquet"
+  },
+  "yeast": {
+    "n_input": 2000,
+    "n_embedded": 2000,
+    "n_failed": 0,
+    "embedding_dim": 1280,
+    "array_path": "data/processed/human_yeast/embeddings/esm2_mean/pilot_500_2000/yeast_esm2_mean.npy",
+    "rows_path": "data/processed/human_yeast/embeddings/esm2_mean/pilot_500_2000/yeast_rows.parquet"
+  }
+}

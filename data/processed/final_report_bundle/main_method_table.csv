@@ -1,0 +1,9 @@
+pair_name,target_species,distance_proxy,method,source_method_name,recall@1,recall@5,recall@10,mrr,jaccard@10,query_coverage,go_resnik@10
+human_mouse,mouse,1,blastp,blastp,1.0,1.0,1.0,1.0,0.1491819041903627,1.0,1.274802312092706
+human_mouse,mouse,1,cosine,cosine,0.97,0.99,0.992,0.9787333333333332,0.1264669689552573,1.0,1.166222117483789
+human_mouse,mouse,1,hybrid_best,blast_top20_rerank_cosine,0.978,0.996,1.0,0.985352380952381,0.1482613222433308,1.0,1.2612889779135266
+human_mouse,mouse,1,reciprocal_best,reciprocal_k10_pool200,0.97,0.988,0.992,0.9782666666666666,0.1465278456499038,1.0,
+human_yeast,yeast,3,blastp,blastp,0.948,0.996,0.998,0.9685333333333332,0.108905999207796,1.0,1.3172520470385214
+human_yeast,yeast,3,cosine,cosine,0.572,0.704,0.76,0.6281142857142855,0.0903043746250144,1.0,1.2074239470789063
+human_yeast,yeast,3,hybrid_best,rank_fusion_alpha0p7,0.886,0.986,0.992,0.928263492063492,0.0930225780336243,1.0,1.21039464137145
+human_yeast,yeast,3,reciprocal_best,reciprocal_k50_pool200,0.514,0.57,0.58,0.5393246031746032,0.0812320102797765,0.754,

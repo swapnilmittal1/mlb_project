@@ -1,0 +1,9 @@
+{
+  "pair_names": [
+    "human_yeast",
+    "human_mouse"
+  ],
+  "max_cases_per_group": 25,
+  "n_candidates": 57,
+  "created_at_utc": "2026-04-23T03:39:09.517938+00:00"
+}

@@ -1,0 +1,17 @@
+{
+  "pair_name": "human_yeast",
+  "subset_json": "data/processed/human_mouse/subsets/pilot_500_2000.json",
+  "best_reciprocal_method": {
+    "method": "reciprocal_k10_pool200",
+    "reciprocal_k": 10,
+    "forward_pool": 200
+  },
+  "comparison_k": 10,
+  "outputs": {
+    "sequence_identity_table": "ortholog_pair_sequence_identity.csv",
+    "pair_method_rank_table": "ortholog_pair_sequence_identity_with_method_ranks.csv",
+    "stratified_metrics_table": "stratified_method_metrics.csv",
+    "per_query_comparison_table": "per_query_method_comparison.csv",
+    "win_loss_counts_table": "method_win_loss_counts.csv"
+  }
+}

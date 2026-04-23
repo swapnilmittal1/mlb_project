@@ -1,0 +1,2 @@
+method,recall@1,recall@5,recall@10,mrr,jaccard@1,jaccard@5,jaccard@10,query_coverage,mean_predictions_per_query,median_predictions_per_query,max_target_seqs,num_threads
+blastp,0.948,0.996,0.998,0.9685333333333331,0.28627556424327005,0.13517198519979562,0.10890599920779609,1.0,7.876,9.0,2000,4

@@ -1,0 +1,17 @@
+embedding_models:
+  esm2:
+    provider: huggingface
+    model_name: facebook/esm2_t33_650M_UR50D
+    pooling_options:
+      - mean
+      - cls
+    layer_options:
+      - last
+      - top4_avg
+  prott5:
+    provider: huggingface
+    model_name: Rostlab/prot_t5_xl_uniref50
+    pooling_options:
+      - mean
+    layer_options:
+      - last

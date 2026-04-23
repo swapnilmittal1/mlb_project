@@ -1,0 +1,9 @@
+{
+  "results_dir": "data/processed/human_yeast/benchmark_results/pilot_500_2000",
+  "processed_dir": "data/processed/human_yeast",
+  "source_species_key": "human",
+  "target_species_key": "yeast",
+  "n_cosine_better": 7,
+  "n_blast_better": 100,
+  "n_ties": 56
+}

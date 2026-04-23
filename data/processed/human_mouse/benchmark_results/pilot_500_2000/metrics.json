@@ -1,0 +1,39 @@
+{
+  "pair_name": "human_yeast",
+  "embed_dir": "data/processed/human_mouse/embeddings/esm2_mean/pilot_500_2000",
+  "seed": 42,
+  "n_query_proteins": 500,
+  "n_target_proteins": 2000,
+  "top_k": 10,
+  "reciprocal_k": 10,
+  "forward_pool_for_reciprocal": 100,
+  "note_go_jaccard": "GO term sets are from go_annotations.parquet. go_summary.parquet is count-only.",
+  "subset_json": "data/processed/human_mouse/subsets/pilot_500_2000.json",
+  "subset_stats": {
+    "source_candidates_with_go_and_ortholog": 12746,
+    "selected_source_proteins": 500,
+    "selected_target_positive_proteins": 515,
+    "selected_target_extra_proteins": 1485,
+    "selected_target_proteins_total": 2000,
+    "ortholog_pairs_in_subset": 547
+  },
+  "cosine_similarity": {
+    "recall_at_1": 0.97,
+    "recall_at_5": 0.99,
+    "recall_at_10": 0.992,
+    "mrr": 0.9787333333333332,
+    "mean_go_jaccard_at_1": 0.5533209440128466,
+    "mean_go_jaccard_at_5": 0.19001523845983828,
+    "mean_go_jaccard_at_10": 0.1264669689552573
+  },
+  "reciprocal_top_10": {
+    "recall_at_1": 0.97,
+    "recall_at_5": 0.988,
+    "recall_at_10": 0.992,
+    "mrr": 0.9782666666666666,
+    "mean_go_jaccard_at_1": 0.5522098329017354,
+    "mean_go_jaccard_at_5": 0.20073416413986847,
+    "mean_go_jaccard_at_10": 0.14805492031857803
+  },
+  "created_at_utc": "2026-04-23T03:31:50.544993+00:00"
+}

@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# GO Annotation files from QuickGO/GOA (often > 100MB; GitHub rejects)
+data/goa_human.gaf
+data/goa_mouse.gaf
+data/**/*.gaf
+
+# Bundled NCBI BLAST+ (~500MB+ of binaries; install from NCBI or your package manager)
+.tools/
+
+# macOS
+.DS_Store

@@ -1,0 +1,11 @@
+biopython
+matplotlib
+numpy
+pandas
+pyarrow
+PyYAML
+requests
+tqdm
+torch
+transformers
+safetensors

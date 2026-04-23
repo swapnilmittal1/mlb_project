@@ -1,0 +1,37 @@
+species_pairs:
+  human_yeast:
+    output_dir: data/processed/human_yeast
+    cache_dir: data/interim/human_yeast
+    source_species:
+      key: human
+      code: HUMAN
+      taxon_id: 9606
+      fasta_path: data/uniprotkb_proteome_UP000005640_2026_04_22.fasta
+      goa_path: data/goa_human.gaf
+    target_species:
+      key: yeast
+      code: YEAST
+      taxon_id: 559292
+      fasta_path: data/uniprotkb_proteome_UP000002311_2026_04_22.fasta
+      goa_path: data/goa_yeast.gaf
+    orthologs:
+      provider: oma
+      pairs_path: data/OMA-Pairs_HUMAN-YEAST_2026-04-22_182234.tsv
+  human_mouse:
+    output_dir: data/processed/human_mouse
+    cache_dir: data/interim/human_mouse
+    source_species:
+      key: human
+      code: HUMAN
+      taxon_id: 9606
+      fasta_path: data/uniprotkb_proteome_UP000005640_2026_04_22.fasta
+      goa_path: data/goa_human.gaf
+    target_species:
+      key: mouse
+      code: MOUSE
+      taxon_id: 10090
+      fasta_path: data/uniprotkb_proteome_UP000000589_2026_04_23.fasta
+      goa_path: data/goa_mouse.gaf
+    orthologs:
+      provider: oma
+      pairs_path: data/OMA-Pairs_HUMAN-MOUSE_2026-04-22.tsv

@@ -1,0 +1,22 @@
+{
+  "version": "1.2",
+  "dbname": "yeast_blast_db",
+  "dbtype": "Protein",
+  "db-version": 5,
+  "description": "/Users/swapnilmittal/Downloads/mlb_project/data/processed/human_yeast/benchmark_results/pilot_500_2000/blast_baseline/work/yeast_targets.fasta",
+  "number-of-letters": 839940,
+  "number-of-sequences": 2000,
+  "last-updated": "2026-04-22T15:44:00",
+  "number-of-volumes": 1,
+  "bytes-total": 1177525,
+  "bytes-to-cache": 858173,
+  "files": [
+    "yeast_blast_db.pdb",
+    "yeast_blast_db.phr",
+    "yeast_blast_db.pin",
+    "yeast_blast_db.pot",
+    "yeast_blast_db.psq",
+    "yeast_blast_db.ptf",
+    "yeast_blast_db.pto"
+  ]
+}

@@ -1,0 +1,3 @@
+pair_name,target_species,distance_proxy,blast_r10,cosine_r10,best_reciprocal_r10,best_hybrid_r10,blast_jaccard10,cosine_jaccard10,best_hybrid_jaccard10
+human_mouse,mouse,1,1.0,0.992,0.992,1.0,0.1491819041903627,0.1264669689552573,0.1482613222433308
+human_yeast,yeast,3,0.998,0.76,0.58,0.992,0.108905999207796,0.0903043746250144,0.0930225780336243

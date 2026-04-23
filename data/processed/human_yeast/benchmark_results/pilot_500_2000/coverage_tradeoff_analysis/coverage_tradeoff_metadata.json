@@ -1,0 +1,6 @@
+{
+  "pair_name": "human_yeast",
+  "results_dir": "data/processed/human_yeast/benchmark_results/pilot_500_2000",
+  "n_methods": 27,
+  "created_at_utc": "2026-04-23T02:46:18.369603+00:00"
+}

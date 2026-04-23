@@ -1,0 +1,18 @@
+{
+  "pair_name": "human_yeast",
+  "metric": "resnik",
+  "subset_json": "data/processed/human_mouse/subsets/pilot_500_2000.json",
+  "results_dir": "data/processed/human_mouse/benchmark_results/pilot_500_2000",
+  "obo_path": "data/go.obo",
+  "methods": [
+    "blast_top20_rerank_cosine",
+    "blast_top50_rerank_cosine",
+    "blastp",
+    "cosine",
+    "rank_fusion_alpha0p7",
+    "rank_fusion_alpha0p8",
+    "rank_fusion_alpha0p9",
+    "reciprocal"
+  ],
+  "created_at_utc": "2026-04-23T03:32:52.951382+00:00"
+}

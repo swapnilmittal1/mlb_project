@@ -1,0 +1,5 @@
+{
+  "n_curated": 57,
+  "curated_csv": "data/processed/failure_review/manual_failure_review_curated.csv",
+  "summary_csv": "data/processed/failure_review/failure_type_percentages.csv"
+}

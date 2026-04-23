@@ -1,0 +1,38 @@
+defaults:
+  pair_name: human_yeast
+  output_dir: data/processed/human_yeast
+  cache_dir: data/interim/human_yeast
+  min_sequence_length: 30
+  exclude_fragments: true
+  exclude_not_qualifier: true
+  go_evidence_exclude:
+    - IEA
+  oma_api:
+    base_url: https://omabrowser.org/api/protein
+    bulk_uniprot_url: https://omabrowser.org/All/oma-uniprot.txt.gz
+    fallback_to_api: false
+    timeout_seconds: 30
+    sleep_seconds: 0.0
+    save_every: 100
+    max_workers: 12
+    max_retries: 3
+    retry_backoff_seconds: 1.5
+
+# ESM-2 embedding extraction and first retrieval benchmark
+embeddings:
+  model_name: facebook/esm2_t33_650M_UR50D
+  pooling: mean
+  batch_size: 4
+  max_length: 1022
+  subdir: embeddings/esm2_mean
+  num_workers: 0
+
+benchmark:
+  results_subdir: benchmark_results
+  top_k: 10
+  reciprocal_k: 10
+  eval_max_forward_candidates: 100
+  go_jaccard_k_values:
+    - 1
+    - 5
+    - 10

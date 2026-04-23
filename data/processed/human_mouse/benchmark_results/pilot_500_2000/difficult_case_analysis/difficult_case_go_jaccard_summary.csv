@@ -1,0 +1,4 @@
+group,n_queries,mean_blast_top1_go_jaccard,mean_cosine_top1_go_jaccard,median_blast_top1_go_jaccard,median_cosine_top1_go_jaccard,mean_go_jaccard_difference_cosine_minus_blast
+cosine better,0,0.0,0.0,0.0,0.0,0.0
+blast better,0,0.0,0.0,0.0,0.0,0.0
+all disagreements,0,0.0,0.0,0.0,0.0,0.0

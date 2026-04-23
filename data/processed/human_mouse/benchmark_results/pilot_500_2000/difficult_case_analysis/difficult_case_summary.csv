@@ -1,0 +1,4 @@
+case_group,n_queries,mean_sequence_identity,mean_query_length,mean_target_length,mean_blast_rank_true_ortholog,mean_cosine_rank_true_ortholog,mean_blast_top1_go_jaccard,mean_cosine_top1_go_jaccard,mean_go_jaccard_difference_cosine_minus_blast
+cosine better,0,0.0,0.0,0.0,,,0.0,0.0,0.0
+blast better,0,0.0,0.0,0.0,,,0.0,0.0,0.0
+tie,0,0.0,0.0,0.0,,,0.0,0.0,0.0

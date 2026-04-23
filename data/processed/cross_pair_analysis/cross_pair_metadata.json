@@ -1,0 +1,8 @@
+{
+  "pair_names": [
+    "human_yeast",
+    "human_mouse"
+  ],
+  "output_dir": "data/processed/cross_pair_analysis",
+  "created_at_utc": "2026-04-23T03:39:02.648899+00:00"
+}

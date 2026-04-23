@@ -1,0 +1,8 @@
+pair_name,stage,elapsed_seconds,n_queries,n_targets,notes
+human_mouse,data_pipeline,131.468,,,bulk OMA-UniProt mapping with local bulk table
+human_mouse,embeddings,1250.626,500.0,2000.0,ESM-2 650M mean pooled pilot subset
+human_mouse,cosine_benchmark,33.094,500.0,2000.0,cosine retrieval benchmark
+human_mouse,reciprocal_sweep,57.229,500.0,2000.0,20 reciprocal variants
+human_mouse,blast_baseline,36.037,500.0,2000.0,BLASTP baseline with max_target_seqs=2000
+human_mouse,hybrid_benchmark,6.667,500.0,2000.0,3 rank-fusion plus 2 rerank variants
+human_mouse,go_semantic_resnik,11.626,500.0,2000.0,Resnik scoring over all saved methods

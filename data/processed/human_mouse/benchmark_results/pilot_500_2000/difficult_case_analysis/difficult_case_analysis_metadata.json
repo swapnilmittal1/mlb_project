@@ -1,0 +1,9 @@
+{
+  "results_dir": "data/processed/human_mouse/benchmark_results/pilot_500_2000",
+  "processed_dir": "data/processed/human_mouse",
+  "source_species_key": "human",
+  "target_species_key": "mouse",
+  "n_cosine_better": 0,
+  "n_blast_better": 0,
+  "n_ties": 0
+}

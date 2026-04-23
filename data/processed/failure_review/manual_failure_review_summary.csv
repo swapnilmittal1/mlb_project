@@ -1,0 +1,7 @@
+pair_name,case_group,resolved_failure_mode,case_count
+human_yeast,blast better,functional analog,20
+human_yeast,blast better,paralog confusion,5
+human_yeast,cosine better,paralog confusion,6
+human_yeast,cosine better,low annotation,1
+human_yeast,tie,paralog confusion,23
+human_yeast,tie,low annotation,2
